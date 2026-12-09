@@ -635,6 +635,8 @@ main { overflow-x: clip; }
 /* masked lines: a little room under each line so descenders never clip */
 .m-line-mask { padding-bottom: 0.12em; margin-bottom: -0.12em; }
 .m-line { will-change: transform; }
+/* word masks: room for descenders (y, q, g) under each word */
+.m-word-mask { padding-bottom: 0.14em; margin-bottom: -0.14em; }
 
 /* rolling labels: the label slides up and a copy rises in from below */
 .roll { display: inline-grid; overflow: hidden; vertical-align: top; line-height: 1.2; }

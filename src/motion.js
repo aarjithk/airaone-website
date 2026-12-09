@@ -273,7 +273,7 @@ export function beatEnter(el, on) {
     const h = el.querySelector('.headline');
     const lede = el.querySelector('.lede');
     if (!h) return;
-    const sh = SplitText.create(h, { type: 'words', mask: 'words' });
+    const sh = SplitText.create(h, { type: 'words', mask: 'words', wordsClass: 'm-word' });
     a = gsap.timeline({ paused: true })
       .from(sh.words, { yPercent: 118, rotate: 4, transformOrigin: '0% 100%', duration: 1.0, ease: EASE, stagger: 0.04 })
       .from(lede || [], { y: 22, opacity: 0, duration: 0.9, ease: EASE }, 0.2);
