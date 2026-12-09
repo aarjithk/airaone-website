@@ -218,6 +218,6 @@ export class ChipScene {
     this.anchors.substrate.set(-2.0, 0.0, 1.2).applyMatrix4(this.substrate.matrixWorld);
     this.anchors.balls.set(1.6, 0, -1.6).applyMatrix4(this.balls.matrixWorld);
 
-    return { bloom: 0.14 + dive * 0.55, exposure: 1.0 };
+    return { bloom: 0.14 + dive * 0.32, exposure: 1.0 };
   }
 }

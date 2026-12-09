@@ -206,7 +206,7 @@ export class CircuitScene {
     tgeo.rotateX(-Math.PI / 2);
     const laneAttr = new Float32Array(lanes.length * 4);
     const traces = new THREE.InstancedMesh(tgeo, new THREE.ShaderMaterial({
-      uniforms: { uTime: { value: 0 }, uColor: { value: new THREE.Color(0.35, 1.35, 1.55) }, uDensity: { value: density * 0.8 }, uPower: { value: 1 } },
+      uniforms: { uTime: { value: 0 }, uColor: { value: new THREE.Color(0.3, 1.1, 1.25) }, uDensity: { value: density * 0.8 }, uPower: { value: 1 } },
       vertexShader: TRACE_VERT, fragmentShader: TRACE_FRAG,
       blending: THREE.AdditiveBlending, depthWrite: false, transparent: true,
     }), lanes.length);
@@ -233,9 +233,9 @@ export class CircuitScene {
     const PK = quality.mobile ? 140 : 280;
     this.packets = new THREE.InstancedMesh(new THREE.BoxGeometry(0.09, 0.06, 0.8), new THREE.MeshBasicMaterial({ color: '#ffffff' }), PK);
     this.packetData = [];
-    const teal = new THREE.Color(0.6, 2.6, 3.0);
-    const white = new THREE.Color(2.6, 2.8, 3.0);
-    const warm = new THREE.Color(3.2, 1.0, 0.45);
+    const teal = new THREE.Color(0.45, 1.55, 1.8);
+    const white = new THREE.Color(1.4, 1.5, 1.6);
+    const warm = new THREE.Color(2.0, 0.65, 0.3);
     for (let k = 0; k < PK; k++) {
       const lane = zLanes[Math.floor(R() * zLanes.length)];
       const c = R() < 0.08 ? warm : R() < 0.5 ? white : teal;
@@ -247,15 +247,15 @@ export class CircuitScene {
     this.zStart = zStart;
 
     // The request we follow
-    this.hero = new THREE.Mesh(new THREE.BoxGeometry(0.13, 0.09, 1.3), new THREE.MeshBasicMaterial({ color: new THREE.Color(3.4, 3.6, 3.8) }));
-    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: dot, color: new THREE.Color(0.5, 1.6, 1.9), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0.9 }));
+    this.hero = new THREE.Mesh(new THREE.BoxGeometry(0.13, 0.09, 1.3), new THREE.MeshBasicMaterial({ color: new THREE.Color(1.8, 1.9, 2.0) }));
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: dot, color: new THREE.Color(0.35, 1.1, 1.3), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0.55 }));
     halo.scale.set(1.6, 1.6, 1);
     this.hero.add(halo);
     scene.add(this.hero);
 
     // Signal sources: three towers with beams rising from them
     this.sources = [];
-    const beamMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(0.4, 1.5, 1.8), transparent: true, opacity: 0.5, blending: THREE.AdditiveBlending, depthWrite: false });
+    const beamMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(0.4, 1.5, 1.8), transparent: true, opacity: 0.28, blending: THREE.AdditiveBlending, depthWrite: false });
     for (const [x, z, h] of [[-6.6, -58, 8], [8.6, -70, 10], [-9.4, -84, 7]]) {
       // The building shader reads instance data, so each tower is an instanced draw of one.
       const tgeo2 = new THREE.BoxGeometry(1, 1, 1).translate(0, 0.5, 0);
@@ -272,8 +272,8 @@ export class CircuitScene {
 
     // The gate glowing on the horizon
     this.gate = new THREE.Group();
-    const ring = new THREE.Mesh(new THREE.TorusGeometry(10, 0.22, 16, 160), new THREE.MeshBasicMaterial({ color: new THREE.Color(3.0, 3.6, 3.8), fog: false }));
-    const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: dot, color: new THREE.Color(0.4, 0.8, 1.05), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, fog: false, opacity: 0.55 }));
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(10, 0.22, 16, 160), new THREE.MeshBasicMaterial({ color: new THREE.Color(1.6, 1.9, 2.0), fog: false }));
+    const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: dot, color: new THREE.Color(0.4, 0.8, 1.05), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, fog: false, opacity: 0.26 }));
     glow.scale.set(70, 70, 1);
     this.gate.add(ring, glow);
     this.gate.position.set(0, 9, zEnd - 30);
@@ -318,6 +318,6 @@ export class CircuitScene {
     this.hero.position.set(0.35, 0.07, camZ - 9 - Math.sin(t * 0.7) * 0.4);
     this.anchors.request.copy(this.hero.position).add(new THREE.Vector3(0, 0.1, 0));
 
-    return { bloom: 0.95, exposure: 1.0 };
+    return { bloom: 0.5, exposure: 1.0 };
   }
 }

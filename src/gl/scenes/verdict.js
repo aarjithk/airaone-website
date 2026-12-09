@@ -57,10 +57,10 @@ export class VerdictScene {
     // Hub
     const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.95, 1.0, 0.16, 96), white);
     hub.position.y = 0.08;
-    const hubRing = new THREE.Mesh(new THREE.TorusGeometry(0.72, 0.05, 12, 96), new THREE.MeshBasicMaterial({ color: new THREE.Color(0.4, 2.2, 2.5) }));
+    const hubRing = new THREE.Mesh(new THREE.TorusGeometry(0.72, 0.05, 12, 96), new THREE.MeshBasicMaterial({ color: new THREE.Color(0.35, 1.5, 1.7) }));
     hubRing.rotation.x = Math.PI / 2;
     hubRing.position.y = 0.17;
-    const hubDot = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 0.04, 48), new THREE.MeshBasicMaterial({ color: new THREE.Color(0.6, 2.6, 2.9) }));
+    const hubDot = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 0.04, 48), new THREE.MeshBasicMaterial({ color: new THREE.Color(0.45, 1.7, 1.9) }));
     hubDot.position.y = 0.18;
     scene.add(hub, hubRing, hubDot);
 
@@ -85,7 +85,7 @@ export class VerdictScene {
       lamp.position.set(6.27, 0.65, 0);
       g.add(slot, strip, gate, lamp);
       if (L.id === 'deny') {
-        const bar = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.5, 0.9), new THREE.MeshBasicMaterial({ color: c.clone().multiplyScalar(2.4) }));
+        const bar = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.5, 0.9), new THREE.MeshBasicMaterial({ color: c.clone().multiplyScalar(1.6) }));
         bar.position.set(4.6, 0.25, 0);
         g.add(bar);
       }

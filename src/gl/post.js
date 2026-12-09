@@ -92,7 +92,8 @@ void main() {
   float line = exp(-abs(d) * 520.0) + exp(-abs(d) * 60.0) * 0.18;
   float life = sin(3.14159 * t);
   col += uEdge * line * life;
-  col += vec3(1.0) * flash * flash * 0.55 * (uMode > 0.5 ? 1.0 : 0.0);
+  // Hide the iris-to-verdict cut in a haze of the verdict scene's own fog (#aab1bc, linear), not a white flash.
+  col = mix(col, vec3(0.40, 0.44, 0.50), flash * flash * 0.55 * (uMode > 0.5 ? 1.0 : 0.0));
   gl_FragColor = vec4(col, 1.0);
 }
 `;

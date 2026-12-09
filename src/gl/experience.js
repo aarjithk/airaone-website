@@ -46,7 +46,7 @@ export async function createExperience({ canvas, hudRoot, hudSvg, reduced }) {
   const mixPass = new SceneMixPass(1, 1, quality.samples);
   const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType }));
   composer.addPass(mixPass);
-  const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.5, 0.55, 0.82);
+  const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.5, 0.42, 0.9);
   composer.addPass(bloom);
   composer.addPass(new OutputPass());
   const finalMat = finalPassMaterial();

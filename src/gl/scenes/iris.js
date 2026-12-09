@@ -10,9 +10,9 @@ varying vec2 vUv;
 void main() {
   vec2 p = vUv - 0.5;
   float r = length(p);
-  float core = exp(-r * r * 28.0) * 5.0 + exp(-r * 6.0) * 0.9;
+  float core = exp(-r * r * 28.0) * 1.5 + exp(-r * 6.0) * 0.45;
   float rays = 0.85 + 0.15 * sin(atan(p.y, p.x) * 18.0 + uTime * 0.3);
-  vec3 col = mix(vec3(0.75, 1.15, 1.25), vec3(1.0), smoothstep(0.25, 0.0, r)) * core * rays * uPower;
+  vec3 col = mix(vec3(0.6, 0.95, 1.05), vec3(0.95, 1.0, 1.02), smoothstep(0.25, 0.0, r)) * core * rays * uPower;
   gl_FragColor = vec4(col, 1.0);
 }
 `;
@@ -20,7 +20,7 @@ const SHAFT_FRAG = /* glsl */ `
 uniform float uPower;
 varying vec2 vUv;
 void main() {
-  float a = pow(1.0 - vUv.y, 2.0) * 0.18 * uPower;
+  float a = pow(1.0 - vUv.y, 2.0) * 0.1 * uPower;
   gl_FragColor = vec4(vec3(0.9, 1.1, 1.2) * a, 1.0);
 }
 `;
@@ -89,7 +89,7 @@ export class IrisScene {
     const edgeCurve = new THREE.QuadraticBezierCurve3(
       new THREE.Vector3(x0, 0, 0), new THREE.Vector3((x0 + x1) / 2, -0.12 * S, 0), new THREE.Vector3(x1, 0, 0));
     const edgeGeo = new THREE.TubeGeometry(edgeCurve, 48, 0.014, 6, false);
-    this.edgeMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(0.7, 1.25, 1.4), fog: false });
+    this.edgeMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(0.55, 0.95, 1.05), fog: false });
     this.blades = [];
     for (let i = 0; i < N; i++) {
       const pivot = new THREE.Group();
@@ -123,9 +123,9 @@ export class IrisScene {
     // Policy rings: segmented dials that lock into line
     this.rings = [];
     const ringDefs = [
-      { r: R * 1.55, z: 0.8, segs: 5, gap: 0.32, speed: 0.16, color: new THREE.Color(1.6, 1.8, 1.9) },
-      { r: R * 1.78, z: 1.1, segs: 7, gap: 0.24, speed: -0.11, color: new THREE.Color(0.4, 1.6, 1.8) },
-      { r: R * 2.02, z: 1.4, segs: 3, gap: 0.42, speed: 0.07, color: new THREE.Color(1.3, 1.45, 1.55) },
+      { r: R * 1.55, z: 0.8, segs: 5, gap: 0.32, speed: 0.16, color: new THREE.Color(1.05, 1.15, 1.25) },
+      { r: R * 1.78, z: 1.1, segs: 7, gap: 0.24, speed: -0.11, color: new THREE.Color(0.3, 1.05, 1.2) },
+      { r: R * 2.02, z: 1.4, segs: 3, gap: 0.42, speed: 0.07, color: new THREE.Color(0.9, 1.0, 1.08) },
     ];
     for (const d of ringDefs) {
       const g = new THREE.Group();
@@ -156,7 +156,7 @@ export class IrisScene {
     const RQ = quality.mobile ? 70 : 140;
     this.reqs = new THREE.InstancedMesh(new THREE.BoxGeometry(0.035, 0.035, 0.7), new THREE.MeshBasicMaterial({ color: '#ffffff' }), RQ);
     this.reqData = [];
-    const teal = new THREE.Color(0.6, 2.4, 2.8), white = new THREE.Color(2.4, 2.6, 2.8), warm = new THREE.Color(3.0, 0.9, 0.4);
+    const teal = new THREE.Color(0.4, 1.4, 1.65), white = new THREE.Color(1.25, 1.35, 1.45), warm = new THREE.Color(1.9, 0.6, 0.3);
     for (let k = 0; k < RQ; k++) {
       const a = rnd() * Math.PI * 2, rr = 2 + rnd() * 9;
       this.reqData.push({ sx: Math.cos(a) * rr, sy: Math.sin(a) * rr, t: rnd(), speed: 0.12 + rnd() * 0.18 });
@@ -179,8 +179,8 @@ export class IrisScene {
     const t = still ? 3.0 : time;
     const open = sstep(0.58, 0.86, local);
     this.lightMat.uniforms.uTime.value = t;
-    this.lightMat.uniforms.uPower.value = 0.3 + open * 0.45;
-    this.edgeMat.color.setRGB(0.7, 1.25, 1.4).multiplyScalar(1 - open * 0.6);
+    this.lightMat.uniforms.uPower.value = 0.3 + open * 0.3;
+    this.edgeMat.color.setRGB(0.55, 0.95, 1.05).multiplyScalar(1 - open * 0.6);
     this.shaftMat.uniforms.uPower.value = open;
 
     // Aperture: inner edge distance from the centre
@@ -226,6 +226,6 @@ export class IrisScene {
       const rg = this.rings[i];
       rg.keyBlock.getWorldPosition(this.anchors['ring' + i]);
     }
-    return { bloom: 0.7, exposure: 1.0 };
+    return { bloom: 0.4, exposure: 1.0 };
   }
 }
