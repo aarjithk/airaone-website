@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en" data-tone="light" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AiraOne — Real-time authorization for every identity</title>
+  <meta name="description" content="AiraOne is a policy-based access-control engine. It evaluates every request by identity, device, risk and intent, then allows, limits, steps up or denies it. In production with 2M+ identities.">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="theme-color" content="#aab1bc">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AiraOne — Real-time authorization for every identity">
+  <meta property="og:description" content="Policy-based access control that decides every request by identity, device, risk and intent. Runs in your cloud, on-prem or hybrid.">
+  <meta property="og:url" content="https://aarjithk.github.io/airaone-website/">
+  <meta property="og:image" content="https://aarjithk.github.io/airaone-website/share.jpg">
+  <link rel="canonical" href="https://aarjithk.github.io/airaone-website/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('reduced');</script>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top" aria-label="AiraOne, back to top">
+      <svg viewBox="0 0 573.7 96" aria-hidden="true"><use href="#logo"/></svg>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#platform">Platform</a>
+      <a href="#why">Why AiraOne</a>
+      <a href="#partners">Partners</a>
+      <a href="#deploy">Deployment</a>
+      <a href="#usecases">Use cases</a>
+    </nav>
+    <a class="btn btn--primary btn--sm nav__cta" href="#demo"><span>Request a demo</span><i aria-hidden="true"></i></a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Menu">
+      <a href="#platform">Platform</a>
+      <a href="#why">Why AiraOne</a>
+      <a href="#partners">Partners</a>
+      <a href="#deploy">Deployment</a>
+      <a href="#usecases">Use cases</a>
+      <a class="btn btn--primary" href="#demo"><span>Request a demo</span><i aria-hidden="true"></i></a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- The journey: one pinned stage, four live scenes, words in reading order. -->
+    <section class="journey" id="top" aria-label="How AiraOne decides">
+      <span class="journey__mark" id="platform" aria-hidden="true"></span>
+      <div class="stage" id="stage">
+        <div class="stage__frame">
+          <div class="stage__poster" aria-hidden="true"></div>
+          <canvas class="stage__gl" id="gl" aria-hidden="true"></canvas>
+          <div class="stage__scrim" aria-hidden="true"></div>
+          <svg class="hud-lines" id="hud-lines" aria-hidden="true"></svg>
+          <div class="hud" id="hud" aria-hidden="true"></div>
+          <div class="marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+
+        <div class="beats wrap">
+          <div class="beat beat--hero" data-beat="hero" data-enter>
+            <p class="eyebrow"><i></i>Intelligent authorization</p>
+            <h1 class="display">Real-time authorization for every identity.</h1>
+            <p class="lede">AiraOne is a policy-based access-control engine. It evaluates every request by identity, device, risk and intent, then allows, limits, steps up or denies it.</p>
+            <div class="actions">
+              <a class="btn btn--primary" href="#demo"><span>Request a demo</span><i aria-hidden="true"></i></a>
+              <a class="btn btn--ghost" href="#platform"><span>See how it decides</span></a>
+            </div>
+            <p class="fact"><b>2M+</b> identities managed in production today</p>
+          </div>
+
+          <div class="beat" data-beat="engine">
+            <p class="eyebrow"><i></i>01 · The engine</p>
+            <h2 class="headline">One engine behind every access decision.</h2>
+            <p class="lede">Roles alone can’t keep up. AiraOne makes a live, explainable decision on every request and adapts to the conditions right now.</p>
+          </div>
+
+          <div class="beat" data-beat="context">
+            <p class="eyebrow"><i></i>02 · Context and intent</p>
+            <h2 class="headline">Every request carries its context.</h2>
+            <p class="lede">AiraOne weighs identity, device, risk and the action attempted, so access matches what is happening right now.</p>
+          </div>
+
+          <div class="beat" data-beat="signals">
+            <p class="eyebrow"><i></i>02 · Signals</p>
+            <h2 class="headline">Signals from the stack you already run.</h2>
+            <p class="lede">AiraOne consumes Entra identity-risk signals and builds decision-ready context from your sources, graded for freshness and trust.</p>
+          </div>
+
+          <div class="beat" data-beat="policy">
+            <p class="eyebrow"><i></i>03 · Policy</p>
+            <h2 class="headline">Policy decides at the moment of access.</h2>
+            <p class="lede">Trust isn’t granted once at the door. Context, posture and governance are checked on every request, for every identity.</p>
+          </div>
+
+          <div class="beat" data-beat="decision">
+            <p class="eyebrow"><i></i>04 · The decision</p>
+            <h2 class="headline">Four outcomes, each with its reason.</h2>
+            <p class="lede">Least privilege by default: the right access, only when it’s warranted. Every decision is governed, auditable and traceable to why.</p>
+          </div>
+        </div>
+
+        <nav class="rail" aria-label="Journey chapters">
+          <ol>
+            <li data-chapter="engine"><a href="#platform"><span>01</span>Engine</a></li>
+            <li data-chapter="context"><a href="#ch-context"><span>02</span>Context</a></li>
+            <li data-chapter="policy"><a href="#ch-policy"><span>03</span>Policy</a></li>
+            <li data-chapter="decision"><a href="#ch-decision"><span>04</span>Decision</a></li>
+          </ol>
+          <div class="rail__bar"><i id="rail-fill"></i></div>
+        </nav>
+        <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false"><span class="motion-toggle__icon" aria-hidden="true"></span><span class="motion-toggle__text">Pause motion</span></button>
+        <p class="scrollcue" aria-hidden="true"><span></span>Scroll to enter</p>
+      </div>
+      <span class="journey__mark" id="ch-context" aria-hidden="true"></span>
+      <span class="journey__mark" id="ch-policy" aria-hidden="true"></span>
+      <span class="journey__mark" id="ch-decision" aria-hidden="true"></span>
+    </section>
+
+    <section class="section" id="azure" aria-labelledby="azure-h">
+      <div class="wrap split">
+        <div class="split__text">
+          <p class="eyebrow"><i></i>Microsoft-ready</p>
+          <h2 class="headline" id="azure-h">Built to fit your Azure estate.</h2>
+          <p class="lede">AiraOne strengthens what you already run. It complements Entra Conditional Access, consumes Entra identity-risk signals and makes fine-grained, real-time decisions for the Azure apps, APIs and resources Entra doesn’t reach.</p>
+          <ul class="checks">
+            <li>Complements Entra Conditional Access</li>
+            <li>Consumes Entra risk signals</li>
+            <li>Fine-grained decisions for Azure apps and APIs</li>
+            <li>No rip-and-replace</li>
+          </ul>
+        </div>
+        <div class="split__visual">
+          <div class="flow" aria-label="Entra decides at sign-in; AiraOne decides on each request after it">
+            <div class="flow__head"><span>Session timeline</span><span class="flow__live"><i></i>live</span></div>
+            <ol class="flow__steps">
+              <li class="flow__step flow__step--signin"><b>Sign-in</b><span>Entra Conditional Access</span><em class="chip chip--allow">Allowed</em></li>
+              <li class="flow__step"><b>Open payroll report</b><span>AiraOne · finance policy</span><em class="chip chip--allow">Allow</em></li>
+              <li class="flow__step"><b>Call invoices API</b><span>AiraOne · read scope only</span><em class="chip chip--limit">Limit</em></li>
+              <li class="flow__step"><b>Export payroll</b><span>AiraOne · risk rose since sign-in</span><em class="chip chip--stepup">Step up</em></li>
+              <li class="flow__step"><b>Change bank details</b><span>AiraOne · separation of duties</span><em class="chip chip--deny">Deny</em></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="why" aria-labelledby="why-h">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow"><i></i>Why it’s different</p>
+          <h2 class="headline" id="why-h">Not another rules engine.</h2>
+          <p class="lede">AiraOne returns more than allow or deny. It brings the context, the governance and the reach that make an access decision trustworthy.</p>
+        </div>
+        <div class="why">
+          <div class="app-frame" id="log">
+            <div class="app-frame__bar">
+              <span class="app-frame__title"><i></i>Decision log</span>
+              <div class="app-frame__filters" role="group" aria-label="Filter decisions">
+                <button type="button" aria-pressed="true" data-filter="all">All</button>
+                <button type="button" aria-pressed="false" data-filter="Allow">Allow</button>
+                <button type="button" aria-pressed="false" data-filter="Limit">Limit</button>
+                <button type="button" aria-pressed="false" data-filter="Step up">Step up</button>
+                <button type="button" aria-pressed="false" data-filter="Deny">Deny</button>
+              </div>
+              <button class="app-frame__pause" type="button" id="log-pause" aria-pressed="false" aria-label="Pause the live log">Pause</button>
+            </div>
+            <div class="log__cols" aria-hidden="true"><span>Identity</span><span>Resource</span><span>Decision</span><span>Reason</span></div>
+            <ol class="log" id="log-rows" aria-live="off"></ol>
+          </div>
+          <ul class="points">
+            <li><h3>Context that’s governed</h3><p>Decision-ready context from your sources, graded for freshness and trust and traceable to its origin.</p></li>
+            <li><h3>Aware of posture and threat</h3><p>Access adapts to an identity’s security posture and live threat signals for the whole session.</p></li>
+            <li><h3>Governance built in</h3><p>Access requests, reviews, entitlements and separation of duties, in one lightweight layer.</p></li>
+            <li><h3>Reaches where others stop</h3><p>Across your identity providers, gateways and apps, and into OT systems and AI agents.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="partners" aria-labelledby="partners-h">
+      <div class="wrap">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow"><i></i>Ecosystem</p>
+            <h2 class="headline" id="partners-h">Works with the identity stack you run.</h2>
+          </div>
+          <div>
+            <p class="lede">AiraOne draws signals from context sources (PIPs) and applies its decisions at enforcement points (PEPs). The partner list keeps growing.</p>
+            <a class="btn btn--ghost" href="#demo"><span>Become a partner</span></a>
+          </div>
+        </div>
+        <div class="eco" aria-label="Context sources feed AiraOne, which sends decisions to enforcement points">
+          <svg class="eco__wires" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true">
+            <g class="eco__base">
+              <path d="M300 70 C 450 70, 450 210, 520 210"/><path d="M300 210 L 520 210"/><path d="M300 350 C 450 350, 450 210, 520 210"/>
+              <path d="M680 210 C 750 210, 750 52, 900 52"/><path d="M680 210 C 760 210, 760 158, 900 158"/><path d="M680 210 C 760 210, 760 262, 900 262"/><path d="M680 210 C 750 210, 750 368, 900 368"/>
+            </g>
+            <g class="eco__pulse">
+              <path d="M300 70 C 450 70, 450 210, 520 210"/><path d="M300 210 L 520 210"/><path d="M300 350 C 450 350, 450 210, 520 210"/>
+              <path d="M680 210 C 750 210, 750 52, 900 52"/><path d="M680 210 C 760 210, 760 158, 900 158"/><path d="M680 210 C 760 210, 760 262, 900 262"/><path d="M680 210 C 750 210, 750 368, 900 368"/>
+            </g>
+          </svg>
+          <div class="eco__col eco__col--in">
+            <p class="eco__label">Context sources · PIPs</p>
+            <div class="node">Identity providers</div>
+            <div class="node">Risk and security signals</div>
+            <div class="node">Data sources</div>
+          </div>
+          <div class="eco__core">
+            <div class="core">
+              <svg viewBox="0 0 573.7 96" aria-hidden="true"><use href="#logo"/></svg>
+              <span>Policy decision</span>
+            </div>
+          </div>
+          <div class="eco__col eco__col--out">
+            <p class="eco__label">Enforcement points · PEPs</p>
+            <div class="node">API and app gateways</div>
+            <div class="node">Applications and data</div>
+            <div class="node">AI agents</div>
+            <div class="node">OT systems</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="deploy" aria-labelledby="deploy-h">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow"><i></i>Deploy your way</p>
+          <h2 class="headline" id="deploy-h">Runs where your data and apps live.</h2>
+          <p class="lede">Deploy AiraOne in your own environment, so access decisions happen close to your apps and data, under your control.</p>
+        </div>
+        <div class="tiles">
+          <article class="tile">
+            <svg class="tile__dia" viewBox="0 0 240 120" aria-hidden="true"><rect x="20" y="22" width="200" height="76" rx="14"/><circle cx="70" cy="60" r="9" class="hot"/><circle cx="120" cy="60" r="6"/><circle cx="170" cy="60" r="6"/><path d="M79 60 H114 M126 60 H164"/></svg>
+            <h3>Your cloud</h3>
+            <p>Decisions run in your own cloud, next to the apps they protect.</p>
+          </article>
+          <article class="tile">
+            <svg class="tile__dia" viewBox="0 0 240 120" aria-hidden="true"><rect x="70" y="14" width="100" height="92" rx="10"/><path d="M82 38 H158 M82 60 H158 M82 82 H158"/><circle cx="120" cy="60" r="9" class="hot"/></svg>
+            <h3>On-prem</h3>
+            <p>For systems and data that stay inside your own walls.</p>
+          </article>
+          <article class="tile">
+            <svg class="tile__dia" viewBox="0 0 240 120" aria-hidden="true"><rect x="14" y="30" width="80" height="60" rx="12"/><rect x="146" y="30" width="80" height="60" rx="10"/><path d="M94 60 H146"/><circle cx="120" cy="60" r="9" class="hot"/></svg>
+            <h3>Hybrid</h3>
+            <p>One set of policies across both, flexible by design.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark statement" id="zero-trust" aria-labelledby="zt-h">
+      <div class="wrap">
+        <p class="eyebrow"><i></i>Built for Zero Trust</p>
+        <h2 class="statement__line" id="zt-h">“Never trust, always verify” doesn’t stop at login.</h2>
+        <p class="lede">AiraOne keeps deciding what identities can do, so trust is earned at every step, for every request.</p>
+      </div>
+    </section>
+
+    <section class="section" id="usecases" aria-labelledby="uc-h">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow"><i></i>Where teams use it</p>
+          <h2 class="headline" id="uc-h">One engine for apps, people and AI agents.</h2>
+        </div>
+        <div class="cases">
+          <article class="case">
+            <p class="case__tag">Cloud</p>
+            <h3>Protects apps and data</h3>
+            <p>Fine-grained, real-time access decisions for your sensitive applications and data.</p>
+            <svg class="case__dia" viewBox="0 0 300 90" aria-hidden="true"><circle cx="30" cy="45" r="7" class="hot"/><path d="M37 45 H120"/><rect x="120" y="25" width="60" height="40" rx="8"/><path d="M180 45 H263"/><circle cx="270" cy="45" r="7"/></svg>
+          </article>
+          <article class="case">
+            <p class="case__tag">People</p>
+            <h3>Governs workforce, customer and partner access</h3>
+            <p>Every identity gets the access it should have, and nothing it shouldn’t.</p>
+            <svg class="case__dia" viewBox="0 0 300 90" aria-hidden="true"><circle cx="30" cy="20" r="6"/><circle cx="30" cy="45" r="6" class="hot"/><circle cx="30" cy="70" r="6"/><path d="M36 20 C 90 20, 90 45, 130 45 M36 45 H130 M36 70 C 90 70, 90 45, 130 45"/><rect x="130" y="25" width="60" height="40" rx="8"/><path d="M190 45 H270"/></svg>
+          </article>
+          <article class="case">
+            <p class="case__tag">Agents</p>
+            <h3>Extends governed access to AI agents</h3>
+            <p>Trusted, governed access for the new wave of autonomous agents.</p>
+            <svg class="case__dia" viewBox="0 0 300 90" aria-hidden="true"><rect x="16" y="28" width="34" height="34" rx="9" class="hot-fill"/><path d="M50 45 H120"/><rect x="120" y="25" width="60" height="40" rx="8"/><path d="M180 45 C 220 45, 220 20, 262 20 M180 45 C 220 45, 220 70, 262 70"/><circle cx="268" cy="20" r="6"/><circle cx="268" cy="70" r="6"/></svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="scale" aria-labelledby="scale-h">
+      <div class="wrap scale">
+        <div>
+          <p class="eyebrow"><i></i>Proven at scale</p>
+          <h2 class="headline" id="scale-h">In production with real customers.</h2>
+          <p class="lede">AiraOne makes access decisions for real organizations today, at enterprise scale.</p>
+        </div>
+        <dl class="stats">
+          <div class="stat stat--big"><dt>Identities managed</dt><dd>2M+</dd></div>
+          <div class="stat"><dt>Status</dt><dd>Live in production</dd></div>
+          <div class="stat"><dt>Environments</dt><dd>Enterprise</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section close" id="demo" aria-labelledby="demo-h">
+      <div class="wrap close__grid">
+        <div>
+          <p class="eyebrow"><i></i>Get started</p>
+          <h2 class="display" id="demo-h">See what access control should feel like.</h2>
+          <p class="lede">Give your identities exactly the access they should have: nothing more, nothing less.</p>
+        </div>
+        <form class="form" id="demo-form" novalidate data-mailto="demo@airaone.example">
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" autocomplete="name" required>
+            <p class="field__error" id="e-name" hidden>Write your name.</p>
+          </div>
+          <div class="field">
+            <label for="f-email">Work email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+            <p class="field__error" id="e-email" hidden>Write a work email we can reply to.</p>
+          </div>
+          <div class="field">
+            <label for="f-company">Company</label>
+            <input id="f-company" name="company" autocomplete="organization" required>
+            <p class="field__error" id="e-company" hidden>Write your company’s name.</p>
+          </div>
+          <div class="field">
+            <label for="f-scale">Identities to govern</label>
+            <select id="f-scale" name="scale">
+              <option>Under 10,000</option>
+              <option>10,000 to 100,000</option>
+              <option>100,000 to 1 million</option>
+              <option>Over 1 million</option>
+            </select>
+          </div>
+          <button class="btn btn--primary btn--wide" type="submit"><span>Request a demo</span><i aria-hidden="true"></i></button>
+          <p class="form__sent" id="form-sent" hidden>Your email app has your demo request ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <svg class="footer__logo" viewBox="0 0 573.7 96" aria-hidden="true"><use href="#logo"/></svg>
+      <div class="footer__row">
+        <nav aria-label="Footer">
+          <a href="#platform">Platform</a>
+          <a href="#why">Why AiraOne</a>
+          <a href="#deploy">Deployment</a>
+          <a href="#demo">Request a demo</a>
+        </nav>
+        <p>© <span id="year">2026</span> AiraOne. All rights reserved. Microsoft and Entra are trademarks of their owners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 573.7 96">
+      <path class="logo-ink" d="M4.25 90 34.54 6H55.83L86.12 90H67.43L61.27 72.14H28.97L22.82 90ZM34.06 57.35H56.3L45.18 24.93Z"/>
+      <path class="logo-accent" d="M101.26 90V6H119.25V90Z"/>
+      <path class="logo-ink" d="M140.9 90V6H177.69Q186.92 6 193.66 9.08Q200.41 12.15 204.13 17.77Q207.86 23.39 207.86 31.08Q207.86 38.77 203.78 44.1Q199.7 49.42 193.07 51.43Q205.49 53.21 206.56 65.86L208.69 90H190.35L188.81 68.7Q188.46 63.85 185.79 61.55Q183.13 59.24 176.74 59.24H158.88V90ZM158.88 44.21H175.68Q182.19 44.21 185.79 41.2Q189.4 38.18 189.4 32.62Q189.4 26.94 185.74 24.04Q182.07 21.14 175.09 21.14H158.88Z"/>
+      <path class="logo-ink" d="M220.99 90 251.28 6H272.57L302.86 90H284.17L278.02 72.14H245.72L239.57 90ZM250.81 57.35H273.05L261.93 24.93Z"/>
+      <path class="logo-ink" d="M355.15 91.89Q342.38 91.89 333.21 86.57Q324.04 81.25 319.13 71.43Q314.22 61.61 314.22 48.12Q314.22 34.63 319.13 24.75Q324.04 14.87 333.21 9.49Q342.38 4.11 355.15 4.11Q367.93 4.11 377.1 9.49Q386.27 14.87 391.18 24.75Q396.09 34.63 396.09 48.12Q396.09 61.61 391.18 71.43Q386.27 81.25 377.1 86.57Q367.93 91.89 355.15 91.89ZM355.15 76.75Q365.68 76.75 371.6 69.24Q377.52 61.72 377.52 48.12Q377.52 34.51 371.6 26.88Q365.68 19.25 355.15 19.25Q344.63 19.25 338.71 26.88Q332.79 34.51 332.79 48.12Q332.79 61.72 338.71 69.24Q344.63 76.75 355.15 76.75Z"/>
+      <path class="logo-ink" d="M413.95 90V6H433.83L467.19 63.97V6H485.18V90H465.06L431.94 34.04V90Z"/>
+      <path class="logo-ink" d="M506.83 90V6H565.27V21.14H524.81V40.43H563.85V55.34H524.81V74.86H566.22V90Z"/>
+    </symbol>
+  </svg>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
